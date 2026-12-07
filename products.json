@@ -1,0 +1,131 @@
+[
+    {
+        "id": 1,
+        "name": "Garlic bread",
+        "price": "₹70.00",
+        "image": "images/garlic bread.jpeg"
+    },
+    {
+        "id": 2,
+        "name": "Idli",
+        "price": "₹90.00",
+        "image": "images/idli.png"
+    },
+    {
+        "id": 3,
+        "name": "Dosa",
+        "price": "₹110.00",
+        "image": "images/dosa.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Chhole bhature",
+        "price": "₹170.00",
+        "image": "images/chhole bhature.png"
+    },
+    {
+        "id": 5,
+        "name": "pav bhaji",
+        "price": "₹160.00",
+        "image": "images/pav bhaji.webp"
+    },
+    {
+        "id": 6,
+        "name": "Burger",
+        "price": "₹70.00",
+        "image": "images/burger.png"
+    },
+    {
+        "id": 7,
+        "name": "Chilli potato",
+        "price": "₹80.00",
+        "image": "images/chilli potato.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Noodles",
+        "price": "₹80.00",
+        "image": "images/noodles.webp"
+    },
+    {
+        "id": 9,
+        "name": "Momos",
+        "price": "₹90.00",
+        "image": "images/momos.webp"
+    },
+    {
+        "id": 10,
+        "name": "Red sauce pasta",
+        "price": "₹110.00",
+        "image": "images/pasta.webp"
+    },
+    {
+        "id": 11,
+        "name": "Blue lagoon",
+        "price": "₹90.00",
+        "image": "images/blue lagoon.png"
+    },
+    {
+        "id": 12,
+        "name": "Mojito",
+        "price": "₹80.00",
+        "image": "images/mojito.png"
+    },
+    {
+        "id": 13,
+        "name": "Buttermilk",
+        "price": "₹50.00",
+        "image": "images/buttermilk.png"
+    },
+    {
+        "id": 14,
+        "name": "Tea",
+        "price": "₹25.00",
+        "image": "images/tea.png"
+    },
+    {
+        "id": 15,
+        "name": "Coffee",
+        "price": "₹35.00",
+        "image": "images/coffee.webp"
+    },
+    {
+        "id": 16,
+        "name": "Gulab jamun",
+        "price": "₹50.00",
+        "image": "images/gulab jamun.webp"
+    },
+    {
+        "id": 17,
+        "name": "Jalebi",
+        "price": "₹70.00",
+        "image": "images/jalebi.webp"
+    },
+    {
+        "id": 18,
+        "name": "Rabdi",
+        "price": "₹80.00",
+        "image": "images/rabdi.png"
+    },
+    {
+        "id": 19,
+        "name": "Chhena toast",
+        "price": "₹70.00",
+        "image": "images/chhena toast.avif"
+    },
+    {
+        "id": 20,
+        "name": "Rasmalai",
+        "price": "₹80.00",
+        "image": "images/rasmalai.jpg"
+    },
+    {
+        "id": 21,
+        "name": "Pizza",
+        "price": "₹210.00",
+        "image": "images/pizza.png"
+    }
+    
+    
+
+]
